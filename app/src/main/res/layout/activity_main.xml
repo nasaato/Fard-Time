@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F4F7F2">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:id="@+id/todayDate" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#52645B" android:textSize="16sp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Время намаза" android:textColor="#163D2D" android:textSize="30sp" android:textStyle="bold"/>
+        <Button android:id="@+id/location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Бишкек ⌄"/>
+        <TextView android:id="@+id/currentPrayer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:background="#174A35" android:gravity="center" android:padding="20dp" android:textColor="#FFFFFF" android:textSize="20sp"/>
+        <TextView android:id="@+id/syncStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="#52645B" android:textSize="12sp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Расписание сегодня" android:textColor="#163D2D" android:textSize="20sp" android:textStyle="bold"/>
+        <LinearLayout android:id="@+id/prayerList" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="vertical"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="Мазхаб для расчёта времени Аср" android:textColor="#52645B" android:textSize="14sp"/>
+        <Spinner android:id="@+id/madhabSpinner" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</ScrollView>
